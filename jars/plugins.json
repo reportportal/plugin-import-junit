@@ -1,6 +1,6 @@
 [
   {
-    "id": "junit",
+    "id": "plugin-import-junit",
     "description": "Reinforce you ReportPortal instance with JUnit import functionality and easily upload your log files right to ReportPortal.",
     "releases": [
       {
