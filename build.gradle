@@ -112,7 +112,7 @@ tasks.register('generateMarketplaceManifest') {
             license      : 'Apache-2.0',
             category     : 'import',
             compatibility: [reportportal: '>=25.1'],
-            homepage     : 'https://github.com/reportportal/plugin-import-junit',
+            homepage     : 'https://reportportal.io/docs/integrations/import/JUnit/',
             access       : 'public',
     ]
     inputs.property('manifest', manifest)
